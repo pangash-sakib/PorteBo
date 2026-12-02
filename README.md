@@ -10,7 +10,7 @@
 
 ---
 
-## 🇬🇧 English
+##  English
 
 ### About the App
 
@@ -64,14 +64,14 @@ Porte Bo! is designed with **privacy first**—no account is required, and your 
 | **Accessibility Service** | Detects which app is currently in the foreground so Greylist timers run accurately and Blacklisted apps are blocked during lockdown. | Never reads screen text, keystrokes, passwords, or messages. All checks happen locally on-device. |
 | **Display over other apps** | Shows the floating Greylist timer pill, doomscroll check-in prompt, and study lockdown stop screen over other apps. | Only draws Porte Bo! overlays; cannot view or capture other apps. |
 | **Mute notifications (DND Access)** | Silences distracting notifications during active study lockdown and restores them when your session ends. | Never logs, reads, or uploads notification content. |
-| **Installed apps list (`QUERY_ALL_PACKAGES`)** | Displays your installed apps inside **App list** so you can choose Open, Timer, or Block rules. | Your app list never leaves your phone. |
+| **Installed apps list** | Displays your installed apps inside **App list** so you can choose Open, Timer, or Block rules. | Your app list never leaves your phone. |
 | **Exact alarms & Run at startup** | Starts scheduled routines/exam lockdowns on time and resumes active rules after a phone reboot. | Runs only for your saved study schedules. |
 | **Notifications & Install packages** | Shows update download progress and lets you install newer Porte Bo! APK releases directly from Settings. | Only fetches public release info from GitHub. |
 | **Internet** | Used only for checking GitHub Releases, fetching official announcements, and sending feedback when **you** tap Send. | Zero background tracking or analytics. |
 
 ---
 
-## 🇧🇩 বাংলা
+## বাংলা
 
 ### App সম্পর্কে
 
@@ -125,7 +125,7 @@ Porte Bo! is designed with **privacy first**—no account is required, and your 
 | **Accessibility Service** | এই মুহূর্তে কোন অ্যাপ খোলা আছে তা শনাক্ত করে Greylist টাইমার চালানো এবং Lockdown-এ Blacklist অ্যাপ ব্লক করার জন্য। | স্ক্রিনের কোনো লেখা, পাসওয়ার্ড, মেসেজ বা টাইপ করা তথ্য কখনো পড়ে না; সবকিছু কেবল ফোনের ভেতরেই কাজ করে। |
 | **Display over other apps** | অন্য অ্যাপের ওপর ভাসমান Timer pill, চেক-ইন পপআপ এবং Block স্ক্রিন দেখানোর জন্য। | শুধু Porte Bo!-এর ওভারলে দেখায়; অন্য অ্যাপের কোনো তথ্য দেখতে বা কপি করতে পারে না। |
 | **Mute notifications (DND Access)** | Lockdown চলাকালীন বিরক্তিকর নোটিফিকেশন মিউট রাখা এবং সময় শেষে আবার স্বাভাবিক করার জন্য। | কোনো নোটিফিকেশনের লেখা সংরক্ষণ বা আপলোড করে না। |
-| **Installed apps list (`QUERY_ALL_PACKAGES`)** | **App list**-এ আপনার ফোনের অ্যাপগুলো দেখানোর জন্য যাতে আপনি Open, Timer বা Block বেছে নিতে পারেন। | আপনার ফোনের অ্যাপের তালিকা কখনো বাইরে পাঠানো হয় না। |
+| **Installed apps list** | **App list**-এ আপনার ফোনের অ্যাপগুলো দেখানোর জন্য যাতে আপনি Open, Timer বা Block বেছে নিতে পারেন। | আপনার ফোনের অ্যাপের তালিকা কখনো বাইরে পাঠানো হয় না। |
 | **Exact alarms ও Startup** | নির্ধারিত সময়ে রুটিন/পরীক্ষার Lockdown শুরু করতে এবং ফোন রিস্টার্টের পরও নিয়ম সক্রিয় রাখতে। | শুধু আপনার সেভ করা রুটিন অনুযায়ী কাজ করে। |
 | **Notifications ও Install packages** | Settings থেকে নতুন Version ডাউনলোডের প্রগ্রেস দেখানো ও আপডেট APK ইনস্টল করার জন্য। | শুধু অফিশিয়াল GitHub Release থেকে আপডেট নেয়। |
 | **Internet** | নতুন Release চেক করা, গুরুত্বপূর্ণ নোটিশ আনা এবং আপনি **Send** চাপলে আপনার পাঠানো ফিডব্যাক পৌঁছানোর জন্য। | পেছনে কোনো ট্র্যাকিং বা অ্যানালিটিক্স চলে না। |
@@ -136,8 +136,7 @@ Porte Bo! is designed with **privacy first**—no account is required, and your 
 
 Created by [@pangash.sakib](https://www.instagram.com/pangash.sakib/)
 
-</div># পড়তে ব! (PorteBo) 📚
-পরীক্ষার সময় ফোনের ফাঁকিবাজি বন্ধ করার অফলাইন অ্যাপ।
+</div> পড়তে ব! (PorteBo) পরীক্ষার সময় ফোনের ফাঁকিবাজি বন্ধ করার অফলাইন অ্যাপ।
 
 ## কী কী পারে
 - অ্যাপগুলোকে ৩ ভাগে রাখা: Whitelist (খোলা), Greylist (৫ মিনিট কোটা), Blacklist (ব্লক)
