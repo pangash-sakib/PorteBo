@@ -1,3 +1,28 @@
+<img width="1080" height="2400" alt="greylist_app_overlay_during_cooldown" src="https://github.com/user-attachments/assets/a980a82f-d680-43fe-8f96-8d0b1e471ef0" />
+<img width="1080" height="2400" alt="greylist_app_overlay_mid-session" src="https://github.com/user-attachments/assets/0769b3ce-aad6-460c-8ef8-5faa4a91371f" />
+<img width="1080" height="2400" alt="home_interface_dark" src="https://github.com/user-attachments/assets/a23e1b67-b096-4b42-830a-434b03026d04" />
+<img width="1080" height="2400" alt="applist_interface_dark" src="https://github.com/user-attachments/assets/47cd6d20-9557-4058-b497-2440de6b5c6d" />
+<img width="1080" height="2400" alt="routine_interface_dark" src="https://github.com/user-attachments/assets/88d7f9a4-4f8f-42f3-9367-9be8f36788ad" />
+<img width="1080" height="2400" alt="scheduled_lockdown_interface" src="https://github.com/user-attachments/assets/40f293e9-5fce-4a21-b956-d2346d46b5de" />
+<img width="1080" height="3468" alt="settings_interface" src="https://github.com/user-attachments/assets/753cfb3f-e93a-455a-a8ef-26be5be320f8" />
+<img width="1080" height="2400" alt="settings_interface_2" src="https://github.com/user-attachments/assets/68311fbd-45fb-4fc8-a95e-7e0ca1e6ed7b" />
+<img width="1080" height="2400" alt="feedback_interface" src="https://github.com/user-attachments/assets/6c6925e6-c9f1-4b98-8034-0f50729d2737" />
+<img width="1080" height="2400" alt="notification_interface" src="https://github.com/user-attachments/assets/9d43f9e1-610f-4e61-920e-faec7589dc20" />
+<img width="1080" height="2400" alt="home_bangla_light_mode" src="https://github.com/user-attachments/assets/bf878156-0eed-4d40-83a1-5e0e433b409e" />
+<img width="1080" height="2400" alt="routine_bangla_light" src="https://github.com/user-attachments/assets/8b17ff1b-9fc1-4d62-aed8-8bed7bdaf616" />
+<img width="1080" height="2400" alt="settings_bangla_light_eye_comfort_on" src="https://github.com/user-attachments/assets/248e63ed-72db-496f-81fa-c754184ddf70" />
+<img width="1080" height="2400" alt="settings_dark_eye_comfort_on" src="https://github.com/user-attachments/assets/d587594a-d658-4dff-83ae-880328e0a3d4" />
+<img width="1080" height="2400" alt="routine_dark_eye_comfort_on" src="https://github.com/user-attachments/assets/8669f687-38b4-4071-b238-109a1c4f2713" />
+<img width="1080" height="2400" alt="home_dark_eye_comfort_on" src="https://github.com/user-attachments/assets/77f2e1d2-116e-419b-b980-3c7a60e2add2" />
+<img width="1080" height="2400" alt="guardian_pin_dark" src="https://github.com/user-attachments/assets/dbe3714c-65f4-45d6-8f2a-f606b55cef2c" />
+<img width="1080" height="2400" alt="guardian_pin_dark_2" src="https://github.com/user-attachments/assets/7aee3dce-9738-4bdb-86ca-bf46a5279ef5" />
+<img width="1080" height="2400" alt="applist_after_guardian_lock" src="https://github.com/user-attachments/assets/199c6fd9-a5d4-460d-85f9-836d5772034c" />
+<img width="1080" height="2400" alt="routine_after_guardian_lock" src="https://github.com/user-attachments/assets/008fd2bc-3be7-4a3a-928a-696e410e7160" />
+<img width="1080" height="2400" alt="settings_after_guardian_lock" src="https://github.com/user-attachments/assets/b50d09cf-18a9-42cb-a3ea-72e89bd0e45c" />
+<img width="1080" height="2400" alt="overlay_test_screen" src="https://github.com/user-attachments/assets/486eac3a-9024-44ea-b25d-7dc98ee06a06" />
+<img width="1080" height="2400" alt="app_color_gradient" src="https://github.com/user-attachments/assets/5ca81f31-29de-467e-9424-bbf6ad51c983" />
+<img width="1080" height="2400" alt="app_color_single" src="https://github.com/user-attachments/assets/94f001f4-7ff7-4bb0-b07f-aa211a1fbd70" />
+<img width="1080" height="2400" alt="daily_routine_time_setting" src="https://github.com/user-attachments/assets/016a5563-bee7-44b7-814a-50b8a77640a4" />
 <div align="center">
 
 # পড়তে ব! · Porte Bo!
